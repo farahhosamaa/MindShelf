@@ -1,0 +1,101 @@
+body {
+    background-image:url('background.jpg');
+}
+.header {
+    color:#271000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background:#bc9c74 ;
+    box-shadow: 0 4px 12px rgba(27, 12, 0, 0.5);
+    border-radius: 0 0 16px 16px;
+    margin-bottom: 30px;
+}
+.header p {
+    font-family: sans-serif;
+}
+.surp {
+    background: linear-gradient(135deg, #271000,#bc9c74);
+    color: white ; 
+    border: none;
+     padding: 12px 24px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight:bold;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    cursor: pointer;
+}
+.cat{
+    display: flex;     
+    gap: 12px;
+    
+}
+.cat button {
+        background: #f5efe6;
+        color: #5c4033 ; 
+        border: 1px solid #d2c2b0;
+        padding: 12px 24px;
+        border-radius: 30px;
+        font-size: 15px;
+        font-weight:bold;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        cursor: pointer;
+    }
+    .cat button:hover {
+        background-color: #d2c2b0;
+        color: #2c1810;
+    }
+.cat button.active {
+    background-color: #5c4033;
+        color: white;
+        border-color: #5c4033;
+        box-shadow: 0 4px 10px rgba(141, 91, 76, 0.3);
+}
+.bookCard img {
+    width:300px;
+    height:300px; 
+    border-radius:8px;
+}
+.books {
+    display: grid; 
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    justify-items: center;
+}
+h3 {
+    color:#271000;
+    background-color: rgba(245, 239, 230, 0.85); 
+    padding: 15px;
+    border-radius: 8px;
+    display: inline-block;
+    font-family: sans-serif;
+}
+.buy {
+    background-color: rgba(245, 239, 230, 0.85); 
+    padding: 15px;
+    border-radius: 8px;
+    color:#271000;
+    display: inline-block;
+    font-family: sans-serif;
+    
+}   
+img:hover {
+    box-shadow: 0 4px 10px rgba(141, 91, 76, 0.9);
+}
+.bookCard {
+    background-color: rgba(245, 239, 230, 0.85); 
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.title {
+    font-family:sans-serif;
+    font-weight:bold;
+    color:#271000;
+}
+.author {
+    font-family:sans-serif;
+    color:#513b2b;
+    font-size: 0.8rem;
+}
